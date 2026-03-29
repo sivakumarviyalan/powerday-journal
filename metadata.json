@@ -1,0 +1,5 @@
+{
+  "name": "PowerDay Journal",
+  "description": "A private, offline-first daily journal to power your day with goal tracking and self-care prompts.",
+  "requestFramePermissions": ["notifications"]
+}
